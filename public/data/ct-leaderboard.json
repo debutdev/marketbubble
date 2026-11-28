@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T18:04:36.199981Z",
+  "fetchedAt": "2026-11-28T23:53:13.955643Z",
   "members": [
     {
       "avatarUrl": null,
@@ -26,14 +26,16 @@
       "verified": false
     },
     {
-      "avatarUrl": null,
-      "description": "",
-      "followers": 0,
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1975912876243095552/YlVLO4Oz.jpg",
+      "description": "ceo @helius @heliusprivacy — Solana RPCs & APIs — cyphercapitalist",
+      "followers": 2279398,
       "handle": "mert",
       "name": "mert",
       "profileUrl": "https://x.com/mert",
       "rank": 3,
-      "recentTweets": [],
+      "recentTweets": [
+        "🤯"
+      ],
       "tag": null,
       "verified": false
     },
